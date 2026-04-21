@@ -1,0 +1,7 @@
+{
+  "name": "docx-reader",
+  "description": "Read Word documents (.docx) including embedded images. Extracts text in document order (paragraphs + tables) and saves all images to a local directory so they can be viewed with the Read tool.",
+  "author": {
+    "name": "local"
+  }
+}
